@@ -1,0 +1,17 @@
+# Rhino: respaldos y bloqueo de archivo abierto
+*.3dmbak
+*.rhl
+
+# Revit: respaldos numerados, carpetas de respaldo y caché de IFC vinculados
+*.[0-9][0-9][0-9][0-9].rvt
+*.[0-9][0-9][0-9][0-9].rfa
+*_backup/
+*.ifc.RVT
+
+# Grasshopper: autoguardados
+*.ghx~
+*.gh~
+
+# Sistema
+Thumbs.db
+desktop.ini
